@@ -60,7 +60,6 @@ Uttaranchal Institute of Technology
 * LeetCode: https://leetcode.com/u/Abhishek_Gusain/
 
 ## 📄 Resume
-
 My resume is available in the repository.
 
 ## 📬 Contact
